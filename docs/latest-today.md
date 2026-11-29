@@ -1,6 +1,6 @@
 # Tech & E-Commerce Headlines
 
-**Generated:** 28. November 2026 13:45
+**Generated:** 29. November 2026 13:52
 
 ## Report: Today
 
@@ -10,32 +10,30 @@
 
 1. **Richpanel helps companies automate 50% of support in 30 days**
    - Source: OpenAI | Date: 23.11.2026
-   - Score: 48.1%
+   - Score: 47.3%
    - [Read More](https://openai.com/business/customer-stories/richpanel-ai-customer-support)
    > Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.
 
-2. **OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work**
-   - Source: TechCrunch | Date: 25.11.2026
-   - Score: 46.7%
-   - [Read More](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/)
-   > OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.
+2. **Iran reportedly used Starlink in military operations against U.S.**
+   - Source: TechCrunch | Date: 28.11.2026
+   - Score: 46.0%
+   - [Read More](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/)
+   > Sounds like SpaceX CEO Elon Musk was not happy when he found out.
 
 ### [TECH] Technology
 
-1. **The absolute best Black Friday deals you can still get**
-   - Source: The Verge | Date: 28.11.2026
-   - Score: 60.1%
-   - [Read More](https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas)
-   > Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, robot vacuums, and so much more. We can’t guarantee a deal you’ve had your eye on will last through Cyber Monday; however, if prior years are any indication, most will stick around through the long weekend.
-As usual, we sorted through thousands of deals to find the ones truly worth sharing, with an eye for the products and services we’ve tested here at The Verge. With prices up across multiple categories due to RAMageddon, some deals may not seem as big as in prior years. For example, Apple’s latest MacBook Air recently fell to its pre-price-hike level for the first time since July. That’s a deal to us, and several other discounts are still taking a similar shape, even as Black Friday draws to a close.
+1. **The best Cyber Monday deals you can already shop**
+   - Source: The Verge | Date: 29.11.2026
+   - Score: 65.4%
+   - [Read More](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas)
+   > Cyber Monday is just around the corner, giving you one last chance to save big on our favorite goods and gear before the holidays. We’ve been monitoring the deal landscape since Black Friday kicked off in earnest, and the good news is that not much has changed since then. Many of the best deals are still available, and while there’s no guarantee, it’s possible those that have expired may return for Cyber Monday.
+Ahead of the busy shopping season, we sorted through thousands of deals to find the ones truly worth sharing, focused on the products and services we’ve tested here at The Verge. With prices up across multiple categories due to RAMageddon and general inflation, some deals may not seem as big as in prior years. For example, Apple’s latest MacBook Air recently fell to its pre-price-hike level for the first time since July. That’s a good deal to us, and several other discounts are still taking a similar shape in the run-up to Cyber Monday.
 AirPods Pro 3
 Apple’s AirPods Pro 3 deliver the best noise cancellation and sound quality of any AirPods yet, along with a more comfortable, secure fit and improved water resistance. They also feature built-in heart rate tracking for workouts and support live translations for a handful of languages. Read our review.
 
 Where to Buy:
 
  $249 $149 at Amazon
- $249 $149 at Walmart
- $249 $149.99 at Best Buy
 
 Disney Plus, Hulu Bundle
 You can get an ad-supported Disney Plus and Hulu bundle for $4.99 a month ($8 off) for an entire year. Both streaming services feature a deep catalog of new and classic TV shows and movies, including The Simpsons, Andor, Toy Story 5, and The Fantastic Four: First Steps.
@@ -50,12 +48,12 @@ Anker’s durable travel adapter delivers up to 100W of power and works in over 
 
 Where to Buy:
 
- $79.99 $59.99 at Amazon
+ $79.99 $59.99 at Amazon (gray)
  $79.99 $59.99 at Amazon (silver)
  $79.99 $59.99 at Anker
 
 Xteink X4 Classic pocket e-reader
-With a 4.3-inch E Ink screen, the Xteink X4 is smaller and more pocketable than any Kindle and Kobo model currently available. It has some drawbacks — it’s limited to TXT and EPUB files — but it’s great for tinkering; it also has a magnetic mount so you can stick it to the back of MagSafe-ready phones.
+With a 4.3-inch E Ink screen, the Xteink X4 is smaller and more pocketable than any Kindle and Kobo model currently available. It has some drawbacks — it’s limited to TXT and EPUB files — but it’s great for tinkering. It also has a magnetic mount so you can stick it to the back of MagSafe-ready phones.
 
 Where to Buy:
 
@@ -71,6 +69,14 @@ Where to Buy:
  $549.99 $499 at Amazon
  $549.99 $499 at Walmart
  $549.99 $499.99 at Best Buy
+
+Alienware AW3426DW QD-OLED Gaming Monitor
+This curved 21:9 34-inch model uses the new (for 2026) Penta Tandem QD-OLED panel, which aims to deliver improved brightness and better handling of low light scenarios in games than the other QD-OLED monitors in this list.
+
+Where to Buy:
+
+ $799.99 $649.99 at Best Buy
+ $799.99 $649.99 at Dell
 
 HBO Max
 An HBO Max Basic subscription provides access to shows like A Knight of the Seven Kingdoms, The Last of Us, and The Pitt, as well as films like Superman and Weapons. You can get a year of the monthly ad-supported subscription for $5.49 a month (about $6 off) until December 1st. 
@@ -96,6 +102,14 @@ Where to Buy:
 
  $33.99 $23.99 at Amazon (white)
  $33.99 $23.8 at SwitchBot (with code BFCMX30)
+ $33.99 $23.99 at Amazon (black)
+
+MSI Claw A8 gaming handheld
+The AMD version of MSI’s late-2025 Claw handheld features the Ryzen Z2 Extreme, 24GB of RAM, and a 1TB SSD, plus an 8-inch 120Hz 1200p screen. It’s likely one of the best-performing handhelds at this price point.
+
+Where to Buy:
+
+ $1299.99 $999.99 at Best Buy (Z2 Extreme)
 
 Apple AirTag (second-gen)
 Apple’s latest AirTags feature an upgraded ultra-wideband chip for more precise location tracking, a noticeably louder speaker, and an expanded Bluetooth range. Read our review.
@@ -107,13 +121,12 @@ Where to Buy:
  $29 $18 at Best Buy
 
 Kodak Charmera Keychain Digital Camera
-The Chamera is not a good camera, but that’s not the point. Kodak’s charming, keychain-friendly tchotchke lets you snap lo-fi memories on a whim, with an ultra-small 1.6-megapixel sensor, a built-in LED flash, and the tiniest amount of storage.
+The Chamera is not a good camera, but that’s not the point. Kodak’s charming, keychain-friendly tchotchke lets you snap lo-fi memories on a whim, with an ultra-small 1.6-megapixel sensor, a built-in LED flash, and the tiniest amount of storage. Read our hands-on.
 
 Where to Buy:
 
  $34.99 $29.74 at Amazon
  $34.99 $29.74 at B&H Photo
- $34.99 at Kodak
 
 Apple MacBook Air 13 (M5)
 Apple’s latest MacBook Air features an M5 chip and starts with 512GB of storage, with significantly faster performance than prior generations. It’s still an excellent machine despite the higher base price, especially given the battery life and speakers. Read our review.
@@ -142,6 +155,14 @@ Where to Buy:
  $12.99 $8.99 at Peacock (monthly, Premium)
  $89.99 $29.99 at Peacock (annual, Select)
 
+Apple iPad (11th generation)
+Apple’s 11th-gen iPad follows up the 10th-gen model with a new A16 chip and few other changes — and is the only Apple tablet to not support Apple Intelligence.
+
+Where to Buy:
+
+ $449 $379 at Amazon (128GB, Wi-Fi)
+ $449 $399 at Best Buy (128GB, Wi-Fi)
+
 Samsung P9 microSD Express card
 The P9 is great if you need more storage for your Nintendo Switch 2. The microSD Express card offers sequential read speeds of up to 800MB/s, but only gadgets with a microSD Express card slot can take full advantage of the highest speeds. That includes certain cameras, tablets, and drones with a microSD USH-I slot.
 
@@ -149,6 +170,13 @@ Where to Buy:
 
  $79.99 $44.99 at Amazon (256GB)
  $149.99 $92.99 at Amazon (512GB)
+
+iPhone Air
+Despite running on the A19 Pro, the 6.5-inch ultrathin phone is a good value, especially at Best Buy’s price for the unlocked version.
+
+Where to Buy:
+
+ $999.99 $799.99 at Best Buy (256GB)
 
 Fanttik X9 Pro Portable Tire Inflator
 The Fanttik X9 Pro can inflate a car tire in under a minute, making routine maintenance fast and easy. There are four one-click presets for cars, motorcycles, bikes, and balls, along with a manual mode that reaches a maximum pressure of 150PSI.
@@ -158,15 +186,6 @@ Where to Buy:
  $79.97 $39.99 at Amazon
  $79.97 $39.99 at Fanttik (w/ code BFX9PRO)
 
-Apple iPad (11th generation)
-Apple’s 11th-gen iPad follows up the 10th-gen model with a new A16 chip and few other changes — and is the only Apple tablet to not support Apple Intelligence.
-
-Where to Buy:
-
- $449 $379 at Amazon (128GB, Wi-Fi)
- $449 $379 at Walmart (128GB, Wi-Fi)
- $449 $399 at Best Buy (128GB, Wi-Fi)
-
 Anker 140W 2-in-1 USB-C to USB-C Cable
 No one should have to deal with a rat’s nest behind their desk when devices like Anker’s 2-in-1 USB-C cable exist. The handy USB-C cable splits at the end, giving you the ability to charge up to two devices from a single port. That means you can split power between a phone and tablet or juice a 16-inch MacBook Pro to 50 percent in just 20 minutes using a single port.
 
@@ -175,6 +194,14 @@ Where to Buy:
  $17.99 $14.24 at Amazon (4-foot)
  $19.99 $15.19 at Amazon (6-foot)
  $17.99 $14.99 at Anker (4-foot)
+
+Govee Table Lamp 2
+Govee’s Table Lamp 2 is way more fun than your average table lamp. The color-changing device boasts built-in scheduling and more than 60 dynamic lighting effects, including preset scenes for various holidays. You can even create custom color combos for when “Dandelion” and other presets just aren’t cutting it.
+
+Where to Buy:
+
+ $79.99 $53.99 at Amazon
+ $79.99 $53.99 at Govee
 
 Wuben G5 rechargeable flashlight
 The Wuben G5 flashlight is as small as a Zippo lighter, yet far more versatile, with a bright, rotatable light that can shine in numerous colors. It features USB-C charging and has an adjustable clip.
@@ -199,16 +226,7 @@ Sony’s XM4 noise-canceling headphones were so good, the company brought them b
 Where to Buy:
 
  $299.99 $198 at Amazon
- $299.99 $198 at Walmart
  $299.99 $199.99 at Best Buy
-
-Govee Table Lamp 2
-Govee’s Table Lamp 2 is way more fun than your average table lamp. The color-changing device boasts built-in scheduling and more than 60 dynamic lighting effects, including preset scenes for various holidays. You can even create custom color combos for when “Dandelion” and other presets just aren’t cutting it.
-
-Where to Buy:
-
- $79.99 $53.99 at Amazon
- $79.99 $53.99 at Govee
 
 Kindle Paperwhite (2024)
 Compared to the last-gen base Kindle model (currently $119.99), the Paperwhite is a much better value. It features waterproofing, better battery life, faster page-turning speeds, and a higher-pixel-density screen that’s slightly larger (7 inches vs. 6 inches).
@@ -217,14 +235,7 @@ Where to Buy:
 
  $199.99 $129.99 at Amazon (with ads)
  $199.99 $129.99 at Best Buy (with ads)
- $199.99 $129.99 at Amazon (with ads)
-
-Noco GB40 UltraSafe Jumpstarter
-Noco’s Boost GB40 is a rechargeable battery with jumper cables to start six-liter gas or three-liter diesel engines. It also has USB ports so you can charge your phone, ensuring you always have a backup plan. 
-
-Where to Buy:
-
- $99.99 $49.98 at Amazon
+ $199.99 $129.99 at Target (with ads)
 
 Oura Ring 5
 The Ring 5 is a fantastic entry point for new users. While short on improvements over its thicker predecessor, it’s hard not to appreciate that it manages to deliver similar battery life despite being thinner. Read our review.
@@ -233,7 +244,7 @@ Where to Buy:
 
  $399 $299 at Walmart
  $399 $299 at Best Buy
- $399 $299.99 at Oura
+ $399 $299 at Oura
 
 Sonos Play
 The water-resistant Sonos Play sits between the Roam 2 and Move 2, offering a balance of portability and room-filling sound. It delivers up to 24 hours of battery life, with a built-in loop for easy carrying. You can also use it as a power bank and pair it with other Sonos speakers over Bluetooth when Wi-Fi isn’t available. Read our review.
@@ -287,7 +298,7 @@ Where to Buy:
 
  $399 $299 at Amazon (GPS, 42mm)
  $399 $299 at Walmart (GPS, 42mm)
- $399 $329 at Best Buy (GPS, 42mm)
+ $449 $349 at Amazon (GPS, 46mm)
 
 Anker Laptop Power Bank
 Anker’s 25,000mAh power bank sports two built-in USB-C cables (one of which is retractable), plus one USB-C and USB-A port. It tops out at 165W when charging two devices simultaneously, or 130W when charging three or four.
@@ -315,13 +326,6 @@ Where to Buy:
  $99 $69 at Walmart
  $99 $69 at Best Buy
 
-Acer Swift Air 14
-Acer’s answer to the MacBook Neo, with an Intel Core 5 processor, 8GB of RAM, 120Hz display, and speedy Thunderbolt 4 ports. We’re still testing this one, but it’s showing promise for an affordable choice.
-
-Where to Buy:
-
- $699.99 $419.99 at Best Buy
-
 Lego Project Hail Mary set
 Outside of the Integrity, few spacecraft made as big a splash in 2026 as the one Ryland Grace piloted in Project Hail Mary. And now, thanks to Lego, you can construct a microscale replica of the titular Hail Mary, complete with a miniature Rocky figure.
 
@@ -346,14 +350,32 @@ Where to Buy:
  $74.99 $54.99 at Best Buy
  $74.99 $54.99 at Target
 
+Philips Hue Festavia string lights
+These smart lights have beautiful colors, a nice selection of festive scenes, and an easy-to-use app. They are super reliable when paired with a Hue Bridge and also work over Bluetooth. They come in three lengths, work with all the major smart home platforms, and are Matter-compatible. Read our review.
+
+Where to Buy:
+
+ $259.99 $185.23 at Amazon (65-foot)
+ $399.99 $280.47 at Amazon (130-foot)
+ $259.99 $194.99 at Philips Hue (65-foot)
+
 MacBook Neo
 Apple’s most affordable laptop uses the same A18 Pro chip found in the iPhone 16 Pro. It features a vibrant 13-inch display, surprisingly good speakers, and 8GB of RAM, making it a solid option for students and anyone who needs a laptop for everyday tasks. Read our review.
 
 Where to Buy:
 
- $799 $699.99 at Amazon (512GB, Touch ID)
+ $799 $699 at Amazon (512GB, Touch ID)
  $699 $649 at Best Buy (256GB)
  $699 $599 at Amazon (256GB)
+
+Nex Playground
+The Nex Playground’s motion-controlled gameplay is designed for ages five and up. It comes with games like Fruit Ninja and Whac-a-Mole, but many more titles are available via a subscription. It’s a ton of fun for kids. This is the lowest price so far in 2026. Read our review.
+
+Where to Buy:
+
+ $299 $209 at Amazon
+ $299 $209 at Walmart
+ $299 $209 at Best Buy
 
 Ember Mug 3 (14-ounce)
 Ember’s latest smart mug is designed to keep your coffee at the ideal temperature for up to three hours, with five temp settings between 120 and 145 degrees Fahrenheit. The third-gen version is similar to prior models; however, you can now adjust the heat settings directly on the mug and throw it in the dishwasher, which wasn’t the case before.
@@ -373,6 +395,15 @@ Where to Buy:
  $1899.99 $999.99 at Best Buy (65-inch)
  $2699.99 $1499.99 at Best Buy (77-inch)
 
+TP-Link Tapo Matter-Certified Smart Plug Mini
+TP-Link’s Wi-Fi smart plug lets you remotely control lamps, fans, and other appliances using your phone or voice commands. It supports Matter, so it works with all major smart home platforms to set schedules and timers to automatically turn devices on or off.
+
+
+Where to Buy:
+
+ $19.99 $7.99 at Amazon
+ $23.99 $14.99 at Amazon (two-pack)
+
 Alienware 32-inch 4K OLED gaming monitor
 One of the most affordable Tandem RGB Stripe OLEDs is even cheaper during Black Friday. The AW3226Q monitor has a 165Hz refresh rate, G-Sync compatibility, better-looking text rendering than most other OLED monitors, and unbeatable contrast.
 
@@ -388,7 +419,6 @@ Where to Buy:
 
  $449.95 $149.95 at Amazon
  $449.95 $149.95 at Best Buy
- $449.95 $149.95 at JBL
 
 Apple Watch Ultra 4
 The latest super-rugged wearable from Apple features better battery life than the previous version, plus AI-powered features like Siri Recap also available on the Series 12.
@@ -403,8 +433,16 @@ Iniu’s P55-E2 Power Bank is an ultra-slim three-port USB charger that’s capa
 Where to Buy:
 
  $36.99 $21.24 at Amazon
- $36.99 $27.99 at Walmart
  $36.99 $27.99 at Best Buy
+
+Govee Uplighter Floor Lamp
+It’s hard to find a cooler lamp than Govee’s Uplighter floor lamp at this price. It can light a room and display a mesmerizing pattern up your wall and onto your ceiling.
+
+Where to Buy:
+
+ $179.99 $119.99 at Amazon
+ $179.99 $119.99 at Walmart
+ $179.99 $119.99 at Govee
 
 Hisense CanvasTV (2026)
 Hisense’s 2026 CanvasTV is a 4K QLED TV that doubles as wall art when you’re not watching. It features a matte, anti-glare display and runs on Google’s excellent TV software; it’s also a great pick for gamers thanks to its snappy 144Hz variable refresh rate and a pair of HDMI 2.1 ports.
@@ -452,7 +490,7 @@ Saros is a third-person sci-fi shooter in which players fight alien enemies on a
 
 Where to Buy:
 
- $69.99 $39.99 at Amazon 
+ $69.99 $39 at Amazon 
  $69.99 $39.99 at Best Buy
  $69.99 $39.89 at PlayStation Store
 
@@ -463,7 +501,7 @@ Where to Buy:
 
  $359 $199 at Amazon
  $359 $199 at Best Buy
- $359 $219 at Bose
+ $359 $199 at Bose
 
 Dreame X60 Ultra
 The Dreame X60 Ultra is a powerful robot vacuum and mop that does a great job of cleaning carpets thanks to its dual roller brushes and 35,000Pa of suction. It can climb over tall thresholds, squeeze under low furniture, and automatically detach its mop pads when vacuuming carpets.
@@ -471,7 +509,7 @@ The Dreame X60 Ultra is a powerful robot vacuum and mop that does a great job of
 Where to Buy:
 
  $1499.99 $999.99 at Amazon
- $1499.99 $999.99 at Best Buy (with Dreame W10 vacuum)
+ $1499.99 $999.99 at Best Buy (with air fyer)
  $1499.99 $999.99 at Dreame
 
 Garmin Forerunner 265S
@@ -488,18 +526,9 @@ Samsung’s last-gen Frame is a 4K QLED TV that displays art on its anti-glare m
 
 Where to Buy:
 
- $899.99 $647.99 at Amazon (50-inch)
+ $899.99 $677.99 at Amazon (50-inch)
  $899.99 $699.99 at Best Buy (55-inch)
- $1497.99 $897.96 at Amazon (65-inch)
-
-TP-Link Tapo Matter-Certified Smart Plug Mini
-TP-Link’s Wi-Fi smart plug lets you remotely control lamps, fans, and other appliances using your phone or voice commands. It supports Matter, so it works with all major smart home platforms to set schedules and timers to automatically turn devices on or off.
-
-
-Where to Buy:
-
- $19.99 $7.99 at Amazon
- $23.99 $14.99 at Amazon (two-pack)
+ $1497.99 $852.99 at Amazon (65-inch)
 
 Pixel Buds 2a
 Google’s latest pair of wireless earbuds features crisp sound, a comfortable design, and solid active noise cancellation, which is great considering the budget-friendly price tag. They even offer built-in support for Gemini and, unlike the entry-level AirPods, a purple option! Read our review.
@@ -518,12 +547,11 @@ Where to Buy:
  $999.99 $699.99 at Amazon (55-inch)
  $1199.99 $799.99 at Amazon (65-inch)
 
-Alienware AW2726DM QD-OLED monitor
+Alienware 27-inch AW2726DM QD-OLED monitor
 If you’re on a tight budget but want spectacular contrast and brightness control that only an OLED can provide, here’s a deal for you. Alienware’s 1440p 27-inch QD-OLED monitor with 240Hz refresh rate is selling at its lowest price yet. Read our hands-on.
 
 Where to Buy:
 
- $349.99 $279.99 at Best Buy
  $349.99 $279.99 at Dell
 
 Dell XPS 13 (2026)
@@ -531,7 +559,7 @@ The best XPS 13 in years. It doesn’t have a headphone jack and starts with onl
 
 Where to Buy:
 
- $799.99 $749 at Best Buy (8GB / 512GB)
+ $799.99 $499.99 at Best Buy (8GB / 512GB)
  $749.99 $549.99 at Dell (8GB / 256GB)
 
 Soundcore Liberty 5 Pro
@@ -559,6 +587,7 @@ Where to Buy:
 
  $179.99 $149.99 at Amazon
  $179.99 $149.99 at Best Buy
+ $179.99 $107.99 at eBay (refurb)
 
 Yoto Mini (2024) speaker
 A great first portable music player/speaker for kids. It uses insertable NFC cards (sold separately) to play music and stories to keep kiddos occupied and entertained without zoning out in front of the TV. This model supports Bluetooth and 3.5mm for private listening, too.
@@ -568,31 +597,13 @@ Where to Buy:
  $79.99 $59.99 at Amazon
  $79.99 $59.99 at Yoto
 
-Nex Playground
-The Nex Playground’s motion-controlled gameplay is designed for ages five and up. It comes with games like Fruit Ninja and Whack-a-Mole Deluxe, but many more titles are available via a subscription. It’s a ton of fun for kids. This is the lowest price so far in 2026. Read our review.
-
-Where to Buy:
-
- $299 $209 at Amazon
- $299 $209 at Walmart
- $299 $209 at Best Buy
-
 Apple AirPods Max (second-gen)
 Nothing has changed in terms of aesthetics, but the Max 2 deliver better sound and some new features. Not exactly worth upgrading for, but fantastic for those who are considering them now. Read our full review.
 
 Where to Buy:
 
- $549 $419 at Amazon
- $549 $419 at Best Buy
-
-Govee Uplighter Floor Lamp
-It’s hard to find a cooler lamp than Govee’s Uplighter floor lamp at this price. It can light a room and display a mesmerizing pattern up your wall and onto your ceiling.
-
-Where to Buy:
-
- $179.99 $119.99 at Amazon
- $179.99 $119.99 at Walmart
- $179.99 $119.99 at Govee
+ $549 $399 at Amazon
+ $549 $399 at Best Buy
 
 Meta Quest 3S
 The Meta Quest 3S is a battery-powered standalone VR headset that has the same chipset as the pricier Quest 3, but with the same lenses and screen resolution as the Quest 2. In addition to being able to play many games from the Meta Store, it can also be connected to a gaming PC to play VR games like Half-Life Alyx. Read our review.
@@ -600,6 +611,7 @@ The Meta Quest 3S is a battery-powered standalone VR headset that has the same c
 Where to Buy:
 
  $349 $297 at Amazon (128GB)
+ $349 $297 at Walmart (128GB)
  $349 $297.49 at Best Buy (128GB)
 
 Ghost of Yōtei
@@ -607,7 +619,6 @@ Sucker Punch’s follow-up to Ghost of Tsushima is everything you could want in 
 
 Where to Buy:
 
- $69.99 $34.99 at Best Buy
  $69.99 $34.99 at PlayStation Store
  $69.99 $34.99 at GameStop
 
@@ -644,7 +655,7 @@ Where to Buy:
  $69 $62.99 at Costco (Physical)
 
 Amazon Alexa Photo Frame
-A 10-inch anti-glare touchscreen that comes in a few design options, it’s a frame that features Alexa and doubles as a smart speaker. It works with Amazon Photos, which offers unlimited storage for Prime members.
+A 10-inch anti-glare touchscreen that comes in a few design options; it’s a frame that features Alexa and doubles as a smart speaker. It works with Amazon Photos, which offers unlimited storage for Prime members. Read our review.
 
 Where to Buy:
 
@@ -665,8 +676,7 @@ Twelve South’s entry-level Bluetooth transmitter delivers up to 25 hours of co
 
 Where to Buy:
 
- $34.99 $25.99 at Amazon (white)
- $34.99 $25.99 at Amazon (black)
+ $34.99 $25.99 at Amazon
  $34.99 $25.99 at Twelve South
 
 Catan (6th Edition)
@@ -675,6 +685,7 @@ In Catan, up to four players strategically compete and trade for resources. The 
 Where to Buy:
 
  $54.99 $24.99 at Amazon
+ $54.99 $24.99 at Target
 
 Control Resonant
 Control Resonant is all about manipulation — of gravity, not people. Remedy’s excellent sequel to Control is an exhilarating action game, with ever-changing combat, twisted level design, and the weirdest traversal mechanics we’ve seen in a long time.
@@ -690,7 +701,7 @@ Birdbuddy’s charming, camera-equipped feeder identifies and snaps shots of eac
 
 Where to Buy:
 
- $299 $149.99 at Amazon
+ $299 $149 at Amazon
 
 Azul
 Azul is a game in which you arrange patterned tiles in order to create the most beautiful tapestry possible. Arranging tiles in a strategic sequence will help you build your score while limiting your opponents’ ability to grow theirs. 
@@ -698,6 +709,7 @@ Azul is a game in which you arrange patterned tiles in order to create the most 
 Where to Buy:
 
  $39.99 $22.49 at Amazon
+ $39.99 $24.99 at Target
 
 Magna-Tile Classic 32-Piece Set
 Magna-Tiles are a quintessential kids’ toy. The colorful, semi-translucent geometric shapes are a favorite here at The Verge, especially for those of us who prefer the simplicity of building with magnets rather than bricks.
@@ -705,13 +717,6 @@ Magna-Tiles are a quintessential kids’ toy. The colorful, semi-translucent geo
 Where to Buy:
 
  $49.99 $34.99 at Amazon
-
-Lego Botanicals Mini Bonsai Trees set
-Lego’s 709-piece kit lets you construct three brick-ified bonsai trees, including a black pine, a ginkgo with yellow leaves, and a wisteria with hanging lilac flowers. It also comes with three ornamental displays, just in case you want a raised stand on which to showcase them.
-
-Where to Buy:
-
- $64.99 $44.99 at Amazon
 
 Sonos Beam (Gen 2)
 The Beam isn’t as powerful as the Sonos Arc, nor can it match the flagship soundbar’s Dolby Atmos immersion bubble. But you still get room-filling surround sound for less money — and the Beam ties into the Sonos ecosystem for added convenience. Read our review.
@@ -754,17 +759,8 @@ With 12.4mm drivers, active noise cancellation, and an IP54 rating, the CMF Buds
 
 Where to Buy:
 
- $49 $17.89 at Amazon (black)
- $49 $19.99 at Amazon (light gray)
-
-Philips Hue Festavia string lights
-These smart lights have beautiful colors, a nice selection of festive scenes, and an easy-to-use app. They are super reliable when paired with a Hue Bridge and also work over Bluetooth. They come in three lengths, work with all the major smart home platforms, and are Matter-compatible. Read our review.
-
-Where to Buy:
-
- $259.99 $185.23 at Amazon (65-foot)
- $399.99 $280.47 at Amazon (130-foot)
- $259.99 $194.99 at Philips Hue (65-foot)
+ $29 $17.89 at Amazon (black)
+ $29 $19.99 at Amazon (light gray)
 
 Echo Dot Max
 The Echo Dot Max features a flat design and a redesigned sound system, which delivers nearly three times the bass as its predecessor. It also offers improved conversation detection and better noise filtering, thanks to Amazon’s new AZ3 chip. Read our review.
@@ -782,7 +778,6 @@ Where to Buy:
 
  $33.89 $10.49 at Amazon
  $33.89 $10.49 at Walmart
- $33.89 $20.33 at Glocusent
 
 Vantage
 Vantage isn’t your typical open-world exploration game. It’s a sci-fi roguelike that has you traversing an alien planet alongside up to five players, each of whom must solve puzzles and complete their mission before their time, morale, or health runs out. It’s not as charming as Stonemaier’s award-winning Wingspan, but it is far more interesting.
@@ -851,13 +846,6 @@ Where to Buy:
  $599 $549 at Best Buy (128GB)
  $599 $594 at Amazon (256GB)
 
-Asus ProArt P14 (RTX Spark)
-The entry point into RTX Spark laptops, the Asus ProArt is a creator-focused MacBook Pro wannabe with a sleek blacked-out design and lovely OLED display. Read our initial Nvidia RTX Spark hands-on.
-
-Where to Buy:
-
- $2599.99 $2399.99 at Best Buy (RTX Spark 18-core, 24GB, 512GB)
-
 Fractal Scape gaming headset
 There are many gaming headsets out there, but few as elegant as Fractal’s Scape. The PC-focused (but Switch- and PlayStation-compatible) wireless headset offers great sound and includes a wireless charger, and it has easy-to-master physical controls.
 
@@ -872,7 +860,6 @@ Everyone knows gift cards aren’t the best gift, but with such steep discounts 
 
 Where to Buy:
 
- $200 $168 at Newegg ($200, w/ code BFF3532)
  $200 $159.99 at Costco ($200)
 
 Xreal One Pro AR glasses
@@ -881,7 +868,6 @@ USB-C display glasses can make travel (or relaxing on the couch) more fun by put
 Where to Buy:
 
  $649 $499 at Amazon
- $649 $524.99 at Best Buy
  $649 $499 at Xreal Shop
 
 Govee Permanent Outdoor Lights 2
@@ -935,12 +921,12 @@ Where to Buy:
  $119.99 $95.99 at Reolink
 
 8BitDo Pro 3 Wireless Controller
-The Pro 3 features swappable ABXY face buttons and joystick caps, providing players with a highly customizable experience. It also features new L4 and R4 macro buttons between the triggers and its USB-C charging port, along with more durable and power efficient TMR joysticks.
+The Pro 3 features swappable ABXY face buttons and joystick caps, providing players with a highly customizable experience. It also features new L4 and R4 macro buttons between the triggers and its USB-C charging port, along with more durable and power-efficient TMR joysticks.
 
 Where to Buy:
 
  $69.99 $54.99 at Amazon (purple)
- $69.99 $47.39 at Amazon (gray)
+ $69.99 $54.49 at Amazon (classic)
 
 Camp Snap 2 digital camera
 Camp Snap’s latest digital point-and-shoot camera may still lack a screen and capture only 8-megapixel stills, but it offers a slimmer design, faster performance, and filters right out of the box. That, along with several other new features, makes it easier for kids to use. 
@@ -967,22 +953,60 @@ Where to Buy:
 
  $39.95 $28.95 at Amazon
 
-Update, November 27th: Updated to reflect current pricing and availability.
+Sonos Era 100 SL
+The Era 100 SL is a more affordable version of the Sonos Era 100, just without a built-in mic. Otherwise, it uses the same speaker system for bass-rich sound. It also supports Bluetooth audio and line-in playback via an optional adapter.
+
+Where to Buy:
+
+ $189 $149 at Amazon
+ $189 $149 at Best Buy
+
+Roborock Q10 S5 Plus
+Despite lacking a multifunction dock, the budget-friendly robot vacuum and mop offers an impressive set of features for the price, including AI-powered obstacle avoidance, sonic mopping, automatic mop lifting, and a self-emptying dock.
+
+Where to Buy:
+
+ $549.99 $229.99 at Amazon
+ $549.99 $229.99 at Roborock
+
+Gigabyte 27-inch MO27Q28GR W-OLED monitor
+Equipped with a fourth-gen Tandem RGB W-OLED panel that can deliver better brightness and inkier blacks than most QD-OLEDs. This monitor is spilling with extras, like USB-C input, and KVM support.
+
+Where to Buy:
+
+ $599.99 $423.99 at Amazon
+
+Nimble SharePower Portable Charger
+For those who enjoy clever devices that just work, we give you Nimble’s “breakable” SharePower Portable Charger. The magnetically joined power bank quickly snaps into a pair of 20W batteries, letting two people charge their phones, or works as a single 10,000mAh unit for larger top-offs.
+
+Where to Buy:
+
+ $79.95 $59.96 at Amazon (at checkout)
+ $79.95 $59.97 at Nimble (at checkout)
+
+Shokz OpenRun Pro 2
+You can keep your favorite jogger or cycler safe while they pump up the jams with these specialized headphones. Shokz’s halo-shaped earpieces pulse sound through the wearer’s jawbone, keeping their ears open. A separate speaker greatly improves bass, while splash resistance and long battery life make them ready for any adventure.
+
+Where to Buy:
+
+ $179.95 $124.95 at Amazon
+ $179 $124.95 at Walmart
+ $179.99 $124.99 at Best Buy
 
 ### [ECOM] E-Commerce
 
 1. **etailment – Das Fachmagazin für E-Commerce und Handel** [E-COMMERCE]
-   - Source: etailment | Date: 28.11.2026
+   - Source: etailment | Date: 29.11.2026
    - Score: 48.6%
    - [Read More](https://etailment.de)
    > Aktuelle Nachrichten, Analysen und Expertenmeinungen zu E-Commerce, Handel, Payment, Logistik und Marketing.
 
-2. **The 29 Very Best Amazon Black Friday Deals (2026): Up to 60% Off** [E-COMMERCE]
+2. **The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off** [E-COMMERCE]
    - Source: Wired | Date: 28.11.2026
-   - Score: 46.9%
+   - Score: 46.5%
    - [Read More](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/)
    > For die-hard Amazon shoppers, the retailer’s “Black Friday Week” sale is still ongoing. Score discounts on our favorite (and tested) products through November 30.
 
 ---
 
-*Generated by Zeitungsjunge • 28. November 2026 13:45*
+*Generated by Zeitungsjunge • 29. November 2026 13:52*
