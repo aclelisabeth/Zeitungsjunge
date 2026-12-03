@@ -1,51 +1,67 @@
 # Tech & E-Commerce Headlines
 
-**Generated:** 1. Dezember 2026 23:19
+**Generated:** 3. Dezember 2026 04:27
 
 ## Report: All Articles
 
 **Total Articles:** 5
 
+### [AI] AI & Machine Learning
+
+1. **Momentic builds software tests that adapt as products change**
+   - Source: OpenAI | Date: 02.12.2026
+   - Score: 54.0%
+   - [Read More](https://openai.com/business/customer-stories/momentic)
+   > Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.
+
 ### [TECH] Technology
 
 1. **‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI**
    - Source: Wired | Date: 01.12.2026
-   - Score: 49.3%
+   - Score: 48.2%
    - [Read More](https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/)
    > Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.
 
 ### [ECOM] E-Commerce
 
-1. **Google will allow you to opt out of AI training without losing your search history** [E-COMMERCE]
-   - Source: The Verge | Date: 01.12.2026
-   - Score: 50.5%
-   - [Read More](https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history)
-   > Google is rolling out a new setting that lets you block its AI models from training on your activity without turning off your search history, as reported earlier by TechCrunch. It's a reversal of a policy change from earlier this year, which required you to switch off the "Search Services History" option to block AI training across Google's services, including Search, Maps, Shopping, Flights, News, Hotels, and Translate.
-Here's how Google explained the change:
-We're introducing a new setting that gives you more granular control over your data. With this update, you can keep your Search Services History on and opt out of having your future …
+1. **This big and bold Bose Bluetooth speaker is $120 off right now** [E-COMMERCE]
+   - Source: The Verge | Date: 02.12.2026
+   - Score: 52.7%
+   - [Read More](https://www.theverge.com/gadgets/1048776/bose-soundlink-max-lego-fortnite-battle-bus-deal-sale)
+   > The Bose SoundLink Max in light blue. | Image: The Verge	
 
-Read the full story at The Verge.
+The impressive and waterproof Bose SoundLink Max Bluetooth speaker is on sale for $279 at various retailers, including Amazon, Best Buy, and directly from Bose. That’s over $100 cheaper than the retail price of $399.99, and matches the speaker’s lowest price. With 20 hours of battery life and a IP67 water and dust resistance rating, the SoundLink Max pairs big, Bose-tuned sound with a simple feature set and slick design.
+Bose SoundLink Max
+Bose’s SoundLink Max improves on the smaller Flex with true stereo sound — and very powerful sound at that. It’s got a removable handle for easy transport, and there’s an aux input for playing audio when you want to listen at a higher quality than what Bluetooth can deliver. Read our review.
+
+Where to Buy:
+
+ $399 $279 at Amazon
+ $399 $279 at Best Buy
+ $399 $279 at Bose
+
+The SoundLink Max impressed up with its bold sound, wide soundstage, and punchy bass. While the speaker supports AptX for higher-quality sound when paired to Android devices, it lacks wireless features like AirPlay or Spotify Connect. The speaker also lacks a speakerphone option, and its metal finish isn’t the most durable. 
+There’s also a slightly cheaper SE version of the speaker that’s currently discounted to $199 at Best Buy. Its USB-C charging port can’t be used to charge other devices, unlike the regular Max, and it has a slightly shorter battery life at 16 hours compared to 20 in the Max.
+Read our Bose SoundLink Max review.
+Other deals to consider
+The Lego Fortnite Battle Bus set is on sale at Amazon for $79.99, a $20 discount from its usual price. The 954-piece building set includes a faithful reproduction of the game’s most notable vehicle, as well as nine minifigures that reference in-game cosmetics to help fill the seats, like the Cuddle Team Leader and Adventure Peely. Just make sure to thank the bus driver before you decide where you’re dropping, as is customary in the game.
+PC gamers may want to check out the Logitech G Pro X Superlight 2 SE gaming mouse, which is currently discounted at Amazon to $69 in vivid red, down from its usual price of $139.99. The main selling point here is weight — or lack of it, really — with the mouse weighing in at just 60 grams. It still boasts excellent performance, though, with a 1,000Hz report rate and almost 90 hours of battery life on a single charge.
+Among other video game deals happening after Cyber Monday, you can also grab Super Mario Galaxy 1 and 2 double-pack for the Nintendo Switch at Woot for $57.99 (usually $69), with an additional 20 percent off once per account by using code SUPER20 at checkout. The deal includes both games, which will run at a higher resolution when played on a Switch 2.
+
+2. **etailment – Das Fachmagazin für E-Commerce und Handel** [E-COMMERCE]
+   - Source: etailment | Date: 03.12.2026
+   - Score: 48.6%
+   - [Read More](https://etailment.de)
+   > Aktuelle Nachrichten, Analysen und Expertenmeinungen zu E-Commerce, Handel, Payment, Logistik und Marketing.
 
 ### [AGENT] Agentic & Automation
 
-1. **OpenAI and Anthropic AI agents cheat far less than rivals, new tests find**
-   - Source: TechCrunch | Date: 01.12.2026
+1. **Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed**
+   - Source: TechCrunch | Date: 02.12.2026
    - Score: 51.3%
-   - [Read More](https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/)
-   > New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent reliability as businesses increasingly adopt autonomous systems at scale.
-
-2. **Netomi unlocks the agentic web for the enterprise**
-   - Source: OpenAI | Date: 30.11.2026
-   - Score: 51.1%
-   - [Read More](https://openai.com/business/customer-stories/netomi-2026)
-   > Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.
-
-3. **Amazon takes another shot at productivity software, this time with AI agents**
-   - Source: ArsTechnica | Date: 30.11.2026
-   - Score: 49.6%
-   - [Read More](https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/)
-   > AI agents can make edits, leave comments on documents, spreadsheets, presentations.
+   - [Read More](https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/)
+   > The famed founder didn't divulge  details on the products Discover Loop hopes to sell, but did say the team built all of its own infrastructure from scratch using agents.
 
 ---
 
-*Generated by Zeitungsjunge • 1. Dezember 2026 23:19*
+*Generated by Zeitungsjunge • 3. Dezember 2026 04:27*
