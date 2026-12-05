@@ -1,6 +1,6 @@
 # Tech & E-Commerce Headlines
 
-**Generated:** 4. Dezember 2026 05:39
+**Generated:** 5. Dezember 2026 13:55
 
 ## Report: Today
 
@@ -10,40 +10,51 @@
 
 1. **Momentic builds software tests that adapt as products change**
    - Source: OpenAI | Date: 02.12.2026
-   - Score: 53.1%
+   - Score: 52.0%
    - [Read More](https://openai.com/business/customer-stories/momentic)
    > Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.
 
+2. **Apple’s latest entry-level AirPods are on sale for just $99 today**
+   - Source: The Verge | Date: 04.12.2026
+   - Score: 49.8%
+   - [Read More](https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale)
+   > The AirPods 5 aren’t our usual recommendation; however, at this price, Apple users would be hard-pressed to find a better set of buds. | Photo: Amelia Holowaty Krales / The Verge	
+
+Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 off), which is the best price we’ve seen on Apple’s cheapest — and most feature-packed — set of entry-level earbuds to date.
+Apple AirPods 5
+
+Where to Buy:
+
+ $129 $99 at Amazon
+ $129 $99 at Best Buy
+ $129 $99 at Target
+
+Normally, we wouldn’t recommend picking up the base AirPods 5 over the higher-end model that comes with a wireless charging case and swipe-based volume controls for $149. That said, if you can live without both, the standard AirPods 5 still pack great sound, live translation with an iPhone 15 Pro or later, and good active noise cancellation, even if they don’t rival the kind of ANC or noise isolation you might get with a sealed pair of earbuds like the aforementioned AirPods Pro 3. They also have adaptive audio and an effective transparency mode designed to keep you clued into your surroundings, which, in our testing, made it sound as though we weren’t wearing earbuds at all.
+AirPods being AirPods, half the appeal still lies in their attractive ecosystem tricks and the way they seamlessly integrate with other Apple products. Wireless earbuds like the Soundcore Liberty 4 NC and the Nothing Ear 3A sound nearly as good and can be found for less, but they don’t offer Find My support for when you lose them, nor do they support head-tracking spatial audio and automatic device switching. Plus, with iOS 27, Apple added a three-band EQ for those who want to fine-tune the sound profile. Now, if only Apple would do something about their measly five hours of battery life (with ANC on).
+Read our full AirPods 5 review.
+
 ### [TECH] Technology
 
-1. **Rumors of the encryption AI apocalypse keep coming**
-   - Source: The Verge | Date: 03.12.2026
-   - Score: 52.8%
-   - [Read More](https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors)
-   > The warnings have become dire. "Do not ignore this. Do not underestimate it," Cloudflare CEO Matthew Prince wrote on X. "hearing … it's probably over for [Bitcoin]," read a popular X post. More advanced encryption standards are needed "as soon as possible," declared a group of some of the world's most powerful tech companies.
-Rumors of the end of encryption don't seem to be dying down. Over the weekend, fears swirled that then-unpublished Anthropic research would break fundamental encryption tech. It turned out that things weren't so immediately catastrophic. But tensions flared again Wednesday night when Anthropic, OpenAI, Cloudflare, and  …
-Read the full story at The Verge.
-
-2. **T. Rowe Price raises $880M for late-stage startups**
+1. **A former textile factory in Lithuania aims to become Europe’s largest tech campus**
    - Source: TechCrunch | Date: 04.12.2026
-   - Score: 48.8%
-   - [Read More](https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/)
-   > T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.
+   - Score: 50.5%
+   - [Read More](https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/)
+   > Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.
 
-3. **How to Understand the NSA’s and Big Tech’s AI Encryption Warnings**
-   - Source: Wired | Date: 03.12.2026
-   - Score: 46.6%
-   - [Read More](https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/)
-   > Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.
+2. **Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive**
+   - Source: ArsTechnica | Date: 04.12.2026
+   - Score: 49.6%
+   - [Read More](https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/)
+   > Help yourself to prizes by helping us raise money for good causes.
 
 ### [ECOM] E-Commerce
 
 1. **etailment – Das Fachmagazin für E-Commerce und Handel** [E-COMMERCE]
-   - Source: etailment | Date: 04.12.2026
+   - Source: etailment | Date: 05.12.2026
    - Score: 48.6%
    - [Read More](https://etailment.de)
    > Aktuelle Nachrichten, Analysen und Expertenmeinungen zu E-Commerce, Handel, Payment, Logistik und Marketing.
 
 ---
 
-*Generated by Zeitungsjunge • 4. Dezember 2026 05:39*
+*Generated by Zeitungsjunge • 5. Dezember 2026 13:55*
