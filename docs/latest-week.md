@@ -1,6 +1,6 @@
 # Tech & E-Commerce Headlines
 
-**Generated:** 7. Dezember 2026 16:30
+**Generated:** 8. Dezember 2026 16:05
 
 ## Report: Last 7 Days
 
@@ -8,44 +8,44 @@
 
 ### [AI] AI & Machine Learning
 
-1. **Momentic builds software tests that adapt as products change**
-   - Source: OpenAI | Date: 02.12.2026
-   - Score: 50.3%
-   - [Read More](https://openai.com/business/customer-stories/momentic)
-   > Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.
+1. **Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million**
+   - Source: TechCrunch | Date: 08.12.2026
+   - Score: 53.9%
+   - [Read More](https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/)
+   > Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.
 
-2. **OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations**
-   - Source: TechCrunch | Date: 07.12.2026
-   - Score: 49.0%
-   - [Read More](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/)
-   > OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.
+2. **Millennium expands access to OpenAI models and expertise**
+   - Source: OpenAI | Date: 08.12.2026
+   - Score: 49.6%
+   - [Read More](https://openai.com/index/millennium-expands-openai-access)
+   > Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.
 
 ### [TECH] Technology
 
-1. **The New York Times is buying Letterboxd for $330 million**
-   - Source: The Verge | Date: 07.12.2026
-   - Score: 50.4%
-   - [Read More](https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition)
-   > The New York Times is acquiring Letterboxd, the social platform where you can track and talk about the films you've watched, for $330 million. Under the deal, Letterboxd will remain free to access, while offering the same subscription options.
-The NYT says Letterboxd will continue operating as a standalone platform with the same leadership team in Auckland, New Zealand. Letterboxd co-founder Matthew Buchanan will report to Joy Robins, a member of the NYT's executive committee. The NYT purchased Letterboxd from Tiny, a Canadian technology holding company that acquired a majority of the social film platform in 2023. The deal is expected to cl …
+1. **Nothing’s Ear Note is a meeting recorder in a nice pair of headphones**
+   - Source: The Verge | Date: 08.12.2026
+   - Score: 48.0%
+   - [Read More](https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones)
+   > The Ear Note’s headphones and case are equally important. | Image: Nothing	
+
+The AI gadget era might still be a ways off, but there is one type of product that's already a hit. It goes by many names: Plaud, Pocket, Notta, HiDock. Its job is to record your life, or at least your meetings, and help you remember all the most important stuff. It's not the sexiest idea about AI hardware, but so far it's about the only one that works.
+Most of these recorders are dedicated, credit card-shaped devices designed to either sit on the table in front of you or stick to the back of your phone (the better to hear your calls). Nothing's new product, called the Ear Note, is something much more elegant. It's a $199 pair of headphones …
 Read the full story at The Verge.
+
+2. **F1 in Abu Dhabi: Now no one has to drive these cars again**
+   - Source: ArsTechnica | Date: 07.12.2026
+   - Score: 47.2%
+   - [Read More](https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/)
+   > The 2026 season delivered some good racing despite flawed technical regulations.
 
 ### [ECOM] E-Commerce
 
 1. **etailment – Das Fachmagazin für E-Commerce und Handel** [E-COMMERCE]
-   - Source: etailment | Date: 07.12.2026
+   - Source: etailment | Date: 08.12.2026
    - Score: 48.6%
    - [Read More](https://etailment.de)
    > Aktuelle Nachrichten, Analysen und Expertenmeinungen zu E-Commerce, Handel, Payment, Logistik und Marketing.
 
-### [AGENT] Agentic & Automation
-
-1. **Robot dogs and drones win DARPA's disaster triage challenge**
-   - Source: ArsTechnica | Date: 04.12.2026
-   - Score: 45.5%
-   - [Read More](https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/)
-   > How a university team mixed people and tech to decide who needs treatment fast.
-
 ---
 
-*Generated by Zeitungsjunge • 7. Dezember 2026 16:30*
+*Generated by Zeitungsjunge • 8. Dezember 2026 16:05*
