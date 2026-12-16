@@ -1,6 +1,6 @@
 # Tech & E-Commerce Headlines
 
-**Generated:** 14. Dezember 2026 21:50
+**Generated:** 16. Dezember 2026 00:50
 
 ## Report: Last 30 Days
 
@@ -8,44 +8,50 @@
 
 ### [TECH] Technology
 
-1. **Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri**
-   - Source: The Verge | Date: 14.12.2026
-   - Score: 50.4%
-   - [Read More](https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview)
-   > If you ask John Ternus, Apple isn't "passive" on AI - it just doesn't want to "ship technology for technology's sake." Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO when he took over for Tim Cook earlier this year, as the company continues to lag behind the likes of Google, Microsoft, and OpenAI. But in an interview on the OMR Podcast, Ternus defended Apple's AI strategy and said he wants the company's devices to be the best for all kinds of AI tools, even those from other companies.
-Here's what Ternus had to say about AI at Apple, and how Apple's handling the risks associated with AI.
+1. **Allstate finally admits massive tech outage was caused by AI-driven cyberattacks**
+   - Source: TechCrunch | Date: 15.12.2026
+   - Score: 49.0%
+   - [Read More](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
+   > The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.
 
- …
-Read the full story at The Verge.
+2. **Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers**
+   - Source: ArsTechnica | Date: 15.12.2026
+   - Score: 47.8%
+   - [Read More](https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/)
+   > The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.
 
 ### [ECOM] E-Commerce
 
-1. **etailment – Das Fachmagazin für E-Commerce und Handel** [E-COMMERCE]
-   - Source: etailment | Date: 14.12.2026
-   - Score: 48.6%
-   - [Read More](https://etailment.de)
-   > Aktuelle Nachrichten, Analysen und Expertenmeinungen zu E-Commerce, Handel, Payment, Logistik und Marketing.
+1. **Grand Theft Auto VI on PS5 is discounted for the first time** [E-COMMERCE]
+   - Source: The Verge | Date: 15.12.2026
+   - Score: 50.3%
+   - [Read More](https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale)
+   > The redemption code will come in the form of a tracking number. | Image: Rockstar Games	
+
+Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version for $69.99, which is $10 off the usual price at every other store.
+Grand Theft Auto VI
+
+Where to Buy:
+
+ $79.99 $69.99 at Woot (PS5)
+
+While it’s technically possible to buy Grand Theft Auto VI in stores with a physical case, all that’s included in the box is a digital code. As for the Woot deal, you won’t even get the case, just the code. The code you’ll be able to redeem on the PlayStation Store will arrive within a confirmation email (within one to two business days) from Woot in the form of a tracking number. I repeat: The tracking number is the redemption code. Weird, but seems pretty straightforward.
+Grand Theft Auto VI is the biggest game launch of all time, selling millions in preorders, and being one of the major factors behind the modern consoles selling out almost everywhere. Beyond its sales figures, the game is a hit, delivering experiences that go well beyond what the franchise was known best for. Sure, you can rob banks, steal cars, and race, but there’s a lot of heart in the latest game, as well. Jason and Lucia are memorable protagonists, with great performances, interesting backstories, and plenty to do in-game to enhance their relationship.
 
 ### [AGENT] Agentic & Automation
 
-1. **ClickHouse raises $500M at $25B valuation from Goldman Sachs**
-   - Source: TechCrunch | Date: 14.12.2026
-   - Score: 51.4%
-   - [Read More](https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/)
-   > With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.
+1. **AI use is accelerating. So is the gap between companies.**
+   - Source: OpenAI | Date: 15.12.2026
+   - Score: 51.8%
+   - [Read More](https://openai.com/index/enterprise-ai-in-2027)
+   > Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
 
-2. **Is insurance the answer?**
-   - Source: OpenAI | Date: 14.12.2026
-   - Score: 49.9%
-   - [Read More](https://openai.com/index/is-insurance-the-answer)
-   > Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.
-
-3. **Is Your AI Employee Struggling? Try Saying ‘I Love You’**
-   - Source: Wired | Date: 14.12.2026
-   - Score: 46.6%
-   - [Read More](https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/)
-   > In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.
+2. **Border Patrol Agent Charged With Murder in Alex Pretti’s Killing**
+   - Source: Wired | Date: 15.12.2026
+   - Score: 46.8%
+   - [Read More](https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/)
+   > The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.
 
 ---
 
-*Generated by Zeitungsjunge • 14. Dezember 2026 21:50*
+*Generated by Zeitungsjunge • 16. Dezember 2026 00:50*
