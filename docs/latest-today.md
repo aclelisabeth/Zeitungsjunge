@@ -1,57 +1,51 @@
 # Tech & E-Commerce Headlines
 
-**Generated:** 16. Dezember 2026 00:50
+**Generated:** 16. Dezember 2026 15:42
 
 ## Report: Today
 
 **Total Articles:** 5
 
+### [AI] AI & Machine Learning
+
+1. **ChatGPT helped a man fight Airbnb. But his use of AI could cost him.**
+   - Source: ArsTechnica | Date: 16.12.2026
+   - Score: 47.9%
+   - [Read More](https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/)
+   > Kansas man fighting Airbnb faces sanctions over his AI use.
+
 ### [TECH] Technology
 
-1. **Allstate finally admits massive tech outage was caused by AI-driven cyberattacks**
+1. **ChatGPT’s Skydive is a wild vision of the AI computer future**
+   - Source: The Verge | Date: 16.12.2026
+   - Score: 52.9%
+   - [Read More](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on)
+   > Skydive is a good listener.	
+
+I'm usually averse to talking to technology when a reasonable alternative exists. But having used ChatGPT's Skydive voice control mode for a bit, I'm completely rethinking that stance. It's quick and almost eerie how good it is - and best of all, it's a silent partner.
+Skydive is part of ChatGPT's desktop app, and it's available only for MacOS right now. You need a Pro account ($100 per month) or higher to access it, and need to let Skydive record your audio and screen content. It'll also need access your microphone. Not for the faint of heart, although OpenAI says it doesn't save images or video of what's on your screen. Once it's enabled, …
+Read the full story at The Verge.
+
+2. **Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space**
+   - Source: Wired | Date: 16.12.2026
+   - Score: 51.9%
+   - [Read More](https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/)
+   > The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.
+
+3. **Allstate finally admits massive tech outage was caused by AI-driven cyberattacks**
    - Source: TechCrunch | Date: 15.12.2026
-   - Score: 49.0%
+   - Score: 48.4%
    - [Read More](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
    > The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.
-
-2. **Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers**
-   - Source: ArsTechnica | Date: 15.12.2026
-   - Score: 47.8%
-   - [Read More](https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/)
-   > The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.
-
-### [ECOM] E-Commerce
-
-1. **Grand Theft Auto VI on PS5 is discounted for the first time** [E-COMMERCE]
-   - Source: The Verge | Date: 15.12.2026
-   - Score: 50.3%
-   - [Read More](https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale)
-   > The redemption code will come in the form of a tracking number. | Image: Rockstar Games	
-
-Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version for $69.99, which is $10 off the usual price at every other store.
-Grand Theft Auto VI
-
-Where to Buy:
-
- $79.99 $69.99 at Woot (PS5)
-
-While it’s technically possible to buy Grand Theft Auto VI in stores with a physical case, all that’s included in the box is a digital code. As for the Woot deal, you won’t even get the case, just the code. The code you’ll be able to redeem on the PlayStation Store will arrive within a confirmation email (within one to two business days) from Woot in the form of a tracking number. I repeat: The tracking number is the redemption code. Weird, but seems pretty straightforward.
-Grand Theft Auto VI is the biggest game launch of all time, selling millions in preorders, and being one of the major factors behind the modern consoles selling out almost everywhere. Beyond its sales figures, the game is a hit, delivering experiences that go well beyond what the franchise was known best for. Sure, you can rob banks, steal cars, and race, but there’s a lot of heart in the latest game, as well. Jason and Lucia are memorable protagonists, with great performances, interesting backstories, and plenty to do in-game to enhance their relationship.
 
 ### [AGENT] Agentic & Automation
 
 1. **AI use is accelerating. So is the gap between companies.**
    - Source: OpenAI | Date: 15.12.2026
-   - Score: 51.8%
+   - Score: 51.3%
    - [Read More](https://openai.com/index/enterprise-ai-in-2027)
    > Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.
 
-2. **Border Patrol Agent Charged With Murder in Alex Pretti’s Killing**
-   - Source: Wired | Date: 15.12.2026
-   - Score: 46.8%
-   - [Read More](https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/)
-   > The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.
-
 ---
 
-*Generated by Zeitungsjunge • 16. Dezember 2026 00:50*
+*Generated by Zeitungsjunge • 16. Dezember 2026 15:42*
