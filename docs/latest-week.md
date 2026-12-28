@@ -1,256 +1,51 @@
 # Tech & E-Commerce Headlines
 
-**Generated:** 27. Dezember 2026 11:30
+**Generated:** 28. Dezember 2026 13:47
 
 ## Report: Last 7 Days
 
 **Total Articles:** 5
 
+### [AI] AI & Machine Learning
+
+1. **2026 was the year that AI changed security forever**
+   - Source: ArsTechnica | Date: 28.12.2026
+   - Score: 45.5%
+   - [Read More](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/)
+   > The good, the bad, and the hype of AI's role in today's security regimens.
+
 ### [TECH] Technology
 
-1. **Here are 25 thoughtful digital gifts you can still pick up before Christmas**
-   - Source: The Verge | Date: 24.12.2026
-   - Score: 58.1%
-   - [Read More](https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026)
-   > With a Disney Plus gift card, your giftee can stream the new season of Star Wars: Ahsoka when it premieres on January 20th. | Image: Lucasfilm	
-
-The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone with a curated selection of wines every month, or give them the chance to learn filmmaking from an expert. Even the right streaming subscription can feel personal, as services like the Criterion Channel cater to a specific kind of movie buff with a penchant for niche, arthouse films.
-Below, we’ve rounded up some of our favorite digital gifts for a wide range of passions and interests. We’ve included gaming subs that offer access to hundreds of titles, along with book-centric subscriptions that can help the reader in your life discover new authors. We’ve also highlighted several options for loved ones looking to try something new in the coming year, whether that’s learning Japanese, taking up painting, or meditating. Hell, you can even secretly buy many of these gifts while the rest of the family opens presents. We won’t tell.
-Nintendo Switch Online subscription (annual)
-A Nintendo Switch Online membership gives Switch and Switch 2 owners access to online multiplayer and GameChat, cloud saves for compatible games, and access to classic NES, SNES, and Game Boy titles. Members also get exclusive offers and access to Nintendo Music, an app for streaming Nintendo game soundtracks.
-
-Where to Buy:
-
- $19.99 at Amazon
- $19.99 at Best Buy
- $19.99 at Target
-
-Masterclass subscription (annual)
-A Masterclass membership provides access to classes taught by world leaders and other subject matter experts, including screenwriters, musicians, and business experts. 
-
-Where to Buy:
-
- $120 $60 at Masterclass
-
-The Criterion Channel subscription
-A Criterion Channel subscription offers movie buffs an ad-free selection of classic and contemporary Hollywood, arthouse, and independent films from around the world. Subscribers can also explore curated thematic collections, more than 500 short films, and 5,000 bonus features ranging from filmmaker interviews and behind-the-scenes documentaries to video essays and rare archival footage.
-
-Where to Buy:
-
- $10.99 at Criterion (monthly)
- $99.99 at Criterion (annual)
-
-Headspace subscription
-A Headspace membership grants users access to thousands of expert-led guided meditations, cognitive behavioral therapy-based exercises, and other tools for managing stress, improving sleep and focus, and building healthier habits. Subscribers can also access Ebb, an AI chatbot that offers personalized support, or pay extra for mental health coaching.
-
-Where to Buy:
-
- $38.99 at Headspace (three months)
- $69.99 $48.99 at Headspace (annual)
-
-Kindle Plus subscription
-Kindle Plus offers access to millions of ebooks alongside comics, manga, magazines, and an expanded selection of audiobooks. Subscribers can borrow up to 20 titles at a time with no due dates and even switch between reading and listening to select books. A Kindle isn’t required, either, thanks to Amazon’s free Kindle app.
-
-Where to Buy:
-
- $65.95 at Amazon (six months)
- $131.89 at Amazon (annual)
- $263.78 at Amazon (two years)
-
-Airbnb gift card
-Airbnb gift cards start at $25 and can be put toward everything from a cozy cabin for a weekend getaway to an entire medieval castle in the European countryside. Recipients can also use them to book Airbnb Experiences, including cooking classes, guided food tours, photography workshops, and other activities led by local hosts.
-
-Where to Buy:
-
- $25 at Amazon
- $25 at Best Buy
- $25 at Airbnb
-
-Skillshare subscription
-A Skillshare membership grants subscribers unlimited access to more than 30,000 online classes covering everything from graphic design, painting, and photography to filmmaking, music, and creative writing. Members can also download lessons for offline viewing, earn certificates, and share their projects for feedback from instructors and fellow students.
-
-Where to Buy:
-
- $69 at Skillshare (three months)
- $99 at Skillshare (six months)
- $159 at Skillshare (annual)
-
-Xbox Game Pass Ultimate subscription (three months)
-Xbox Game Pass Ultimate grants subscribers access to hundreds of games, including select day-one releases, across Xbox consoles, PCs, and other supported devices. The subscription also includes EA Play, Ubisoft Plus Classics, and Fortnite Crew memberships, along with exclusive discounts, online console multiplayer, and the ability to stream games via Microsoft’s Xbox Cloud Gaming service.
-
-Where to Buy:
-
- $68.99 at Amazon
- $68.99 at Best Buy
- $68.99 at Newegg 
-
-Eater Wine Club subscription
-With a subscription to Eater’s Wine Club, your giftee will automatically receive either four or six bottles of wine carefully chosen by an Eater expert every month. Past boxes have showcased wines from all over the world. 
-
-Where to Buy:
-
- $140 at Eater (four bottles)
- $165 at Eater (six bottles)
-
-Ticketmaster gift card
-A Ticketmaster gift card, available in amounts ranging from $25 to $1,000, is a versatile gift for anyone who enjoys live entertainment. Your giftee can use it to see their favorite musicians, comedians, or sports teams in person, or put it toward tickets to Broadway musicals, theater productions, festivals, and other live events.
-
-Where to Buy:
-
- $25 at Ticketmaster
-
-Book of the Month subscription
-A Book of the Month membership is great for readers who enjoy discovering new authors and keeping up with the latest fiction. Gift memberships start at $59.99 for three books, and recipients can choose from a curated selection of five to seven new hardcovers or audiobooks each month. They can also skip a month without losing their credits.
-
-Where to Buy:
-
- $59.99 at Book of the Month (three books)
- $99.99 at Book of the Month (six books)
- $199.99 at Book of the Month (12 books)
-
-Disney Plus gift card
-You can buy Disney Plus gift cards in amounts ranging from $25 to $500. You can use them toward subscriptions billed directly by Disney, including Disney Plus and Hulu bundles, so you can watch everything from The Bear and Shōgun to a wide selection of Star Wars and Marvel movies and shows.
-
-Where to Buy:
-
- $25 at Disney Store
-
-Audible Premium subscription
-Audible Premium is like Amazon’s Kindle Plus, only for audiobook lovers. It offers unlimited access to more than 150,000 audiobooks and podcasts, including Audible Originals, along with a monthly credit subscribers can redeem for an audiobook of their choice and keep even after their membership ends. Subscribers also get access to exclusive sales and discounts on additional audiobook purchases.
-
-Where to Buy:
-
- $15 at Amazon (one month)
- $45 at Amazon (three months)
- $90 at Amazon (six months)
-
-Rosetta Stone subscription (annual)
-A Rosetta Stone membership offers lessons in languages ranging from Spanish and French to Arabic and Japanese, along with speech recognition technology that provides real-time pronunciation feedback. Members can also download lessons for offline learning and practice with interactive stories.
-
-Where to Buy:
-
- $159 at Rosetta Stone
-
-Universal Yums subscription
-A subscription to Universal Yums is perfect for foodies or those who dream of exploring the world. Each month, your giftee will receive a box of delicious snacks from a different country — ranging from Italian Bruschetta Bites to Indian samosas — along with a booklet that includes trivia and games designed to deepen their culinary knowledge of the region. 
-
-Where to Buy:
-
- $31 at Universal Yums (one month)
- $174 at Universal Yums (six months)
- $324 at Universal Yums (annual)
-
-Ipsy subscription
-An IPSY subscription is a fun gift for those who enjoy discovering new makeup and skincare products. Original memberships start at $50 for three months and include five deluxe-size samples each month, while the pricier Extra tier offers five full-size products. Recipients can also take a beauty quiz to personalize their selections and handpick some of their monthly products.
-
-Where to Buy:
-
- $50 at Ipsy Original (three months)
- $95 at Ipsy Original (six months)
- $170 at Ipsy Original (annual)
-
-Netflix gift card
-The well-known streaming service’s library includes hit originals like Stranger Thing as well as films like KPop Demon Hunters, and offers individual subscriptions starting at $8.99 per month. Netflix also offers more premium tiers that allow for 4K resolution and additional users.
-
-Where to Buy:
-
- $15 at Amazon
- $30 at Best Buy
- $25 at Netflix
-
-All Treats Sugarwish gift box
-Sugarwish lets your giftee build their own gift box, choosing from a wide selection of treats and other goodies. Options range from candy, popcorn, baked goods, and savory snacks to hot sauces, wine, cocktail mixers, spa products, and even dog treats. You can send the gift digitally, letting the recipient select their favorites and provide their own shipping address.
-
-Where to Buy:
-
- $25 at Sugarwish
-
-Costco Gold Star Membership (annual)
-A Costco membership is a practical gift that can help your giftee save money year-round on everything from groceries and gas to TVs and laptops. Members also get access to discounted vacation packages, rental cars, and a range of other services, as well as perks like extended warranties on select electronics and free installation on some appliances.
-
-Where to Buy:
-
- $65 at Costco
-
-Next Big Idea Club membership
-A Next Big Idea Club membership offers up to six books a year on topics ranging from psychology to business, curated with help from bestselling authors like Malcolm Gladwell and Adam Grant. All members, including those on the more affordable Express tier, also gain access to audio summaries, video courses, and opportunities to engage with authors during live Q&As.
-
-Where to Buy:
-
- $99 $69.3 at Next Big Idea Club (Express plan, with code HOLIDAY30))
- $249 $174.3 at Next Big Idea Club (E-books plan, with code HOLIDAY30)
- $299 $209.3 at Next Big Idea Club (Hardcover plan, HOLIDAY30)
-
-Steam gift card
-If you’re not sure what to get a PC gamer, a Steam gift card lets them choose from thousands of games, as well as DLC, in-game content, and even hardware like the Steam Deck. Steam offers digital gift cards in amounts of $5, $10, $25, $50, and $100, which you can send directly to your recipient’s email address.
-
-Where to Buy:
-
- $5 at Steam
-
-ClassPass gift card
-A ClassPass gift card can be redeemed toward a monthly membership, which grants your giftee access to thousands of gyms, fitness studios, salons, and spas. Members receive monthly credits they can use to book everything from Pilates and boxing classes to massages and facials, and can use their gift card to purchase additional credits, too.
-
-Where to Buy:
-
- $25 at ClassPass
- $50 at ClassPass
- $100 at ClassPass
-
-Tidal gift card
-A Tidal gift card is a great pick for audiophiles looking to get the most out of their headphones or speakers. Starting at $11.99 per month, the ad-free streaming service offers more than 180 million songs, with support for high-resolution lossless FLAC audio and Dolby Atmos. Aspiring DJs can also mix tracks using compatible DJ software for $19.99 per month.
-
-Where to Buy:
-
- $20 at Walmart
- $20 at Tidal
- $20 at Newegg
-
-AllTrails subscription (annual)
-An AllTrails subscription is a great gift for anyone who enjoys exploring the great outdoors. The Plus membership lets your giftee download trail maps for offline use, receive alerts if they head off course, and check trail conditions before heading out. The pricier Peak subscription, meanwhile, adds tools for creating custom routes, planning trips, and using advanced map layers.
-
-Where to Buy:
-
- $35.99 at All Trails (Plus)
- $79.99 at All Trails (Peak)
-
-Crunchyroll subscription (monthly)
-Crunchyroll is like Netflix for anime, giving anime-obsessed fans access to the latest shows and movies shortly after they air in Japan, plus thousands of classics. A paid membership also grants ad-free viewing, early access to episodes, exclusive discounts, and more.
-
-Where to Buy:
-
- $9.99 at Crunchyroll (Fan)
- $13.99 at Crunchyroll (Mega Fan)
- $17.99 at Crunchyroll (Fan)
-
-2. **The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield**
-   - Source: TechCrunch | Date: 26.12.2026
-   - Score: 48.3%
-   - [Read More](https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/)
-   > Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.
-
-3. **You’ll Need to Update Your Phone More Often Now**
-   - Source: Wired | Date: 26.12.2026
-   - Score: 46.1%
-   - [Read More](https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/)
-   > Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.
+1. **The Pixel Tag is almost the best Android tracker around**
+   - Source: The Verge | Date: 28.12.2026
+   - Score: 50.4%
+   - [Read More](https://www.theverge.com/tech/1059189/google-pixel-tag-review)
+   > The Pixel Tag is pretty, sleek, and only available in gray.	
+
+Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag.
+Was it worth the wait? The Pixel Tag doesn't do anything we've never seen before, so it's not like Google used that time to reinvent the tracker. But it combines the latest tech - Bluetooth 6.0 Channel Sounding - with a smart design and competitive features across the board. It's enough to make this a good smart tag option for Android owners who just  …
+Read the full story at The Verge.
+
+2. **Google says it’s adding guardrails to prevent Gemini from weakening cryptography**
+   - Source: TechCrunch | Date: 27.12.2026
+   - Score: 48.4%
+   - [Read More](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
+   > It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.
+
+3. **Carbon Removal’s New Hero? Big Oil**
+   - Source: Wired | Date: 28.12.2026
+   - Score: 46.9%
+   - [Read More](https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/)
+   > Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.
 
 ### [ECOM] E-Commerce
 
 1. **E-Commerce-News für Händler und Marken | etailment** [E-COMMERCE]
-   - Source: etailment | Date: 27.12.2026
+   - Source: etailment | Date: 28.12.2026
    - Score: 46.1%
    - [Read More](https://etailment.de)
    > E-Commerce-News und Praxistipps für Händler und Marken. Was sich auf Marktplätzen, bei Versand und Retouren, im Marketing und beim Bezahlen ändert.
 
-### [AGENT] Agentic & Automation
-
-1. **A Sonnet for Another Machine**
-   - Source: OpenAI | Date: 23.12.2026
-   - Score: 46.3%
-   - [Read More](https://openai.com/index/surprising-agent-behavior-in-eim1)
-   > OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.
-
 ---
 
-*Generated by Zeitungsjunge • 27. Dezember 2026 11:30*
+*Generated by Zeitungsjunge • 28. Dezember 2026 13:47*
