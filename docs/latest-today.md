@@ -1,6 +1,6 @@
 # Tech & E-Commerce Headlines
 
-**Generated:** 28. Dezember 2026 13:47
+**Generated:** 29. Dezember 2026 13:12
 
 ## Report: Today
 
@@ -8,44 +8,42 @@
 
 ### [AI] AI & Machine Learning
 
-1. **2026 was the year that AI changed security forever**
-   - Source: ArsTechnica | Date: 28.12.2026
-   - Score: 45.5%
-   - [Read More](https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/)
-   > The good, the bad, and the hype of AI's role in today's security regimens.
+1. **Get Ready for AI in Your Brain**
+   - Source: Wired | Date: 29.12.2026
+   - Score: 46.9%
+   - [Read More](https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/)
+   > AI bros have been talking for years about merging human intelligence and artificial intelligence. Now they want to do it through BCIs.
 
 ### [TECH] Technology
 
-1. **The Pixel Tag is almost the best Android tracker around**
-   - Source: The Verge | Date: 28.12.2026
+1. **Anthropic removes Claude feature that silently scanned your devices**
+   - Source: The Verge | Date: 29.12.2026
    - Score: 50.4%
-   - [Read More](https://www.theverge.com/tech/1059189/google-pixel-tag-review)
-   > The Pixel Tag is pretty, sleek, and only available in gray.	
-
-Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag.
-Was it worth the wait? The Pixel Tag doesn't do anything we've never seen before, so it's not like Google used that time to reinvent the tracker. But it combines the latest tech - Bluetooth 6.0 Channel Sounding - with a smart design and competitive features across the board. It's enough to make this a good smart tag option for Android owners who just  …
+   - [Read More](https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner)
+   > Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as "spyware." The undisclosed "Umber Finch" module was uncovered by Chinese developer WildVariable, who found that it performed 153 native system queries about his PC and generated a report containing 136 data fields. Information gathered by the feature included details about hardware specifications, security software, and even user activity.
+In an updated Claude Support article, Anthropic said the module was a "fraud prevention test" that ran b …
 Read the full story at The Verge.
 
-2. **Google says it’s adding guardrails to prevent Gemini from weakening cryptography**
-   - Source: TechCrunch | Date: 27.12.2026
-   - Score: 48.4%
-   - [Read More](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
-   > It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.
-
-3. **Carbon Removal’s New Hero? Big Oil**
-   - Source: Wired | Date: 28.12.2026
-   - Score: 46.9%
-   - [Read More](https://www.wired.com/story/expired-tired-wired-carbon-removal-big-oil/)
-   > Big Tech used to spend billions on carbon removal to meet their climate goals. AI and Trump have led to a huge dip in that spending, but carbon dioxide has a surprising new buyer.
+2. **Film Technica: Our top picks for the best films of 2026**
+   - Source: ArsTechnica | Date: 29.12.2026
+   - Score: 45.5%
+   - [Read More](https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/)
+   > Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.
 
 ### [ECOM] E-Commerce
 
-1. **E-Commerce-News für Händler und Marken | etailment** [E-COMMERCE]
-   - Source: etailment | Date: 28.12.2026
+1. **The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield** [E-COMMERCE]
+   - Source: TechCrunch | Date: 28.12.2026
+   - Score: 58.3%
+   - [Read More](https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/)
+   > Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.
+
+2. **E-Commerce-News für Händler und Marken | etailment** [E-COMMERCE]
+   - Source: etailment | Date: 29.12.2026
    - Score: 46.1%
    - [Read More](https://etailment.de)
    > E-Commerce-News und Praxistipps für Händler und Marken. Was sich auf Marktplätzen, bei Versand und Retouren, im Marketing und beim Bezahlen ändert.
 
 ---
 
-*Generated by Zeitungsjunge • 28. Dezember 2026 13:47*
+*Generated by Zeitungsjunge • 29. Dezember 2026 13:12*
